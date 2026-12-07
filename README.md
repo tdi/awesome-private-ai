@@ -191,6 +191,7 @@ Private AI enables you to keep your data, models, and infrastructure **under you
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - Self-hosted, highly customizable frontend for local models, with extensive character, prompt, and context management.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Source-available screen/audio history with local search and MCP; supports local Whisper transcription and Ollama, while configured cloud AI, transcription, sync, or integrations can send context off-device.
 
+- [Knovum](https://github.com/madebyzan/knovum) - Desktop knowledge workspace that keeps notes, PDFs and recordings on-device, with local transcription, embeddings, OCR and cited Q&A.
 
 ## Image & Video Generation
 > Run diffusion and video models on your own GPUs.
