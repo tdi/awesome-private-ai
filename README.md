@@ -110,6 +110,7 @@ Private AI enables you to keep your data, models, and infrastructure **under you
 - [agentgateway](https://github.com/agentgateway/agentgateway) - Gateway for managing and orchestrating AI agents with support for local deployment.
 - [LangChain](https://www.langchain.com/) - Agent and LLM orchestration framework.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual workflow builder for creating and deploying AI-powered agents and workflows with built-in API servers.
+- [Engine7](https://engine7.ai) - Self-hosted AI companion with long-term memory, goals and chat channels; runs on your own computer, one-click installer for Windows/macOS.
 - [Haystack](https://haystack.deepset.ai) - End-to-end RAG pipelines.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - No-code LangChain UI.
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for LLM apps.
