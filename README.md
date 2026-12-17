@@ -34,6 +34,7 @@ Private AI enables you to keep your data, models, and infrastructure **under you
 - [sglang](https://github.com/sgl-project/sglang) - Fast serving engine for LLMs and vision-language models, with RadixAttention prefix caching and a structured generation language.
 - [mlx-lm](https://github.com/ml-explore/mlx-lm) - Fast, Apple Silicon-optimized LLM inference engine for running models locally and privately.
 - [oMLX](https://github.com/jundot/omlx) - macOS-native MLX inference server with paged SSD KV caching and continuous batching. Serves LLM, VLM, embedding, and reranker models over OpenAI- and Anthropic-compatible endpoints for local coding agents on Apple Silicon.
+- [Locals](https://github.com/Generated-Computers/Locals) - MLX server that runs many agents at once on one Mac. Works offline once a model is downloaded, accepts requests only from the same computer, and serves OpenAI-, Anthropic-, and Ollama-compatible APIs.
 - [Jan](https://jan.ai/) - Privacy-first, offline AI assistant and LLM runtime for local, secure inference.
 - [LM Studio](https://lmstudio.ai/) - Cross-platform desktop app for running local LLMs with an easy-to-use interface.
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - Powerful and customizable cross-platform desktop app for LLM inference with built in web search, RAG, MCP support, and a quick assistant hotkey to summon your LLM from anywhere. Supports a wide variety of providers and OpenAI compatible endpoints for local inference.
