@@ -182,6 +182,7 @@ Private AI enables you to keep your data, models, and infrastructure **under you
 ## UI & Interaction Layers
 > Self-hosted chat & AI frontends.
 
+- [Alook](https://github.com/alookai/alook) - Open-source, self-hostable group chat for humans and local coding agents with a local daemon, SQLite setup, and egress privacy filters; inference runs via connected agent CLIs (including local endpoints).
 - [Chatbot UI](https://github.com/mckaywrigley/chatbot-ui) - Open-source ChatGPT clone.
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Enhanced web UI for LLMs.
 - [AnythingLLM](https://anythingllm.com/) - Full-stack private LLM workspace.
