@@ -157,6 +157,7 @@ Private AI enables you to keep your data, models, and infrastructure **under you
 > Measure and monitor private deployments without shipping traces to a vendor.
 
 - [Langfuse](https://github.com/langfuse/langfuse) - Self-hostable LLM observability, tracing, prompt management, and evaluation.
+- [LangWatch](https://github.com/langwatch/langwatch) - Self-hostable tracing, evaluation, and simulated-user testing for LLM applications and agents, so traces stay on your own servers.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Local-first evaluation and red-teaming for prompts and models, runnable entirely offline in CI.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Unit-testing framework for LLM outputs, with metrics that can run against locally hosted judge models.
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - The standard harness for benchmarking language models, supporting local vLLM and Hugging Face backends.
