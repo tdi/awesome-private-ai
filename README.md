@@ -238,6 +238,7 @@ Private AI enables you to keep your data, models, and infrastructure **under you
 
 - [Nexus](https://github.com/grafbase/nexus) - Open-source AI router to aggregate Model Context Protocol (MCP) servers, intelligently route requests to the best LLMs, and provide security, governance, observability, and simplified architecture for private AI deployments. [Blog](https://nexusrouter.com/blog/introducing-nexus-the-open-source-ai-router)
 - [Bifrost](https://github.com/maximhq/bifrost) - Self-hosted, open-source AI gateway for multi-provider routing, failover, observability, guardrails, and budget controls.
+- [GoModel](https://github.com/ENTERPILOT/GoModel) - Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, supporting local servers such as Ollama, vLLM and SGLang, with usage tracking, budgets and air-gapped operation.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Self-hosted proxy exposing 100+ model backends — including Ollama, vLLM, and any OpenAI-compatible server — behind one API, with keys, budgets, routing, and logging.
 
 
